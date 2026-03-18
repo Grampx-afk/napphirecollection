@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NAPPHIRE COLLECTION</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close" id="lightboxClose">✕</span>
+  <img id="lightboxImg" src="" alt="">
+  <div class="lightbox-info">
+    <h3 id="lightboxName"></h3>
+    <p id="lightboxTag"></p>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <span class="nav-logo">Napphire</span>
+  <ul class="nav-links">
+    <li><a href="#collection">Collection</a></li>
+    <li><a href="#about">Atelier</a></li>
+    <li><a href="#testimonials">Stories</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-img-grid">
+    <div><img src="images/hero/hero1.jpg" alt=""></div>
+    <div><img src="images/hero/hero2.jpg" alt=""></div>
+    <div><img src="images/hero/hero3.jpg" alt=""></div>
+    <div><img src="images/hero/hero4.jpg" alt=""></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Luxury Fashion House · Est. 2024</p>
+    <h1 class="hero-title">NAPH<span>PHIRE</span><br>COLLECTION</h1>
+    <p class="hero-subtitle">Where Elegance Becomes Identity</p>
+    <div class="hero-cta">
+      <a href="#collection" class="btn-primary"><span>Explore Collection</span></a>
+      <a href="#about" class="btn-ghost">Our Story</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>Haute Couture</span><span class="dot">◆</span>
+    <span>Luxury Timepieces</span><span class="dot">◆</span>
+    <span>Designer Footwear</span><span class="dot">◆</span>
+    <span>Exclusive Gowns</span><span class="dot">◆</span>
+    <span>Men's Tailoring</span><span class="dot">◆</span>
+    <span>Fine Accessories</span><span class="dot">◆</span>
+    <span>Napphire Collection</span><span class="dot">◆</span>
+    <span>Haute Couture</span><span class="dot">◆</span>
+    <span>Luxury Timepieces</span><span class="dot">◆</span>
+    <span>Designer Footwear</span><span class="dot">◆</span>
+    <span>Exclusive Gowns</span><span class="dot">◆</span>
+    <span>Men's Tailoring</span><span class="dot">◆</span>
+    <span>Fine Accessories</span><span class="dot">◆</span>
+    <span>Napphire Collection</span><span class="dot">◆</span>
+  </div>
+</div>
+
+<!-- COLLECTION -->
+<section id="collection">
+  <div class="collection-header">
+    <p class="section-label">Curated Pieces</p>
+    <h2 class="section-title">The <em>Collection</em></h2>
+  </div>
+  <div class="filter-bar" id="filterBar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="gowns">Gowns</button>
+    <button class="filter-btn" data-filter="menswear">Menswear</button>
+    <button class="filter-btn" data-filter="watches">Watches</button>
+    <button class="filter-btn" data-filter="shoes">Shoes</button>
+    <button class="filter-btn" data-filter="accessories">Accessories</button>
+  </div>
+
+  <div class="grid" id="collectionGrid">
+
+    <!-- GOWNS -->
+    <div class="card" data-category="gowns" data-name="Petal Couture Gown" data-tag="Gowns · SS2025">
+      <img src="images/gowns/gown1.jpg" alt="Petal Couture Gown">
+      <div class="card-overlay">
+        <span class="card-tag">Gowns · SS2025</span>
+        <h3 class="card-name">Petal Couture Gown</h3>
+        <p class="card-desc">A dramatic floral masterpiece crafted from layered organza petals. Made for the extraordinary woman who commands every room she enters.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="gowns" data-name="Noir Lattice Ballgown" data-tag="Gowns · FW2025">
+      <img src="images/gowns/gown2.jpg" alt="Noir Lattice Ballgown">
+      <div class="card-overlay">
+        <span class="card-tag">Gowns · FW2025</span>
+        <h3 class="card-name">Noir Lattice Ballgown</h3>
+        <p class="card-desc">A structured black-and-white lattice strapless gown with a dramatic high-low skirt. Adorned with a sapphire necklace clasp — where fashion meets fine jewellery.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="gowns" data-name="Ivory Ethereal Slip" data-tag="Gowns · Resort 2025">
+      <img src="images/gowns/gown3.jpg" alt="Ivory Ethereal Slip">
+      <div class="card-overlay">
+        <span class="card-tag">Gowns · Resort 2025</span>
+        <h3 class="card-name">Ivory Ethereal Slip</h3>
+        <p class="card-desc">Fluid silk charmeuse that moves like water. A minimalist silhouette with hand-embroidered gold detailing at the neckline. Effortless luxury redefined.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <!-- MENSWEAR -->
+    <div class="card" data-category="menswear" data-name="Heritage Plaid Suit" data-tag="Menswear · FW2025">
+      <img src="images/menswear/men1.jpg" alt="Heritage Plaid Suit">
+      <div class="card-overlay">
+        <span class="card-tag">Menswear · FW2025</span>
+        <h3 class="card-name">Heritage Plaid Suit</h3>
+        <p class="card-desc">Oversized double-breasted plaid blazer with wide-leg trousers. A modern reinterpretation of British tailoring — raw, rebellious, and refined. Gold chain detail included.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="menswear" data-name="Onyx Luxury Co-ord" data-tag="Menswear · SS2025">
+      <img src="images/menswear/men2.jpg" alt="Onyx Luxury Co-ord">
+      <div class="card-overlay">
+        <span class="card-tag">Menswear · SS2025</span>
+        <h3 class="card-name">Onyx Luxury Co-ord</h3>
+        <p class="card-desc">All-black oversized shirt and wide-leg trouser set in premium Japanese crepe. Paired with obsidian bead accessories — the ultimate Lagos power look.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="menswear" data-name="Midnight Velvet Blazer" data-tag="Menswear · FW2025">
+      <img src="images/menswear/men3.jpg" alt="Midnight Velvet Blazer">
+      <div class="card-overlay">
+        <span class="card-tag">Menswear · FW2025</span>
+        <h3 class="card-name">Midnight Velvet Blazer</h3>
+        <p class="card-desc">Deep navy Italian velvet single-breasted blazer with gold-tone buttons. Worn open over a crisp white shirt — the modern dandy's essential statement piece.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <!-- WATCHES -->
+    <div class="card" data-category="watches" data-name="Le Temps Doré" data-tag="Watches · Signature">
+      <img src="images/watches/watch1.jpg" alt="Le Temps Doré">
+      <div class="card-overlay">
+        <span class="card-tag">Watches · Signature</span>
+        <h3 class="card-name">Le Temps Doré</h3>
+        <p class="card-desc">18k gold-plated case with a champagne sunburst dial. Swiss automatic movement, sapphire crystal glass. A timepiece that tells more than just time — it tells your story.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="watches" data-name="Noir Chronograph" data-tag="Watches · Limited Edition">
+      <img src="images/watches/watch2.jpg" alt="Noir Chronograph">
+      <div class="card-overlay">
+        <span class="card-tag">Watches · Limited Edition</span>
+        <h3 class="card-name">Noir Chronograph</h3>
+        <p class="card-desc">All-black PVD-coated steel case with a slate carbon dial and rose-gold subdials. Built for the man who wears darkness like a tailored suit. Only 50 pieces worldwide.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="watches" data-name="Argent Moon Phase" data-tag="Watches · Prestige">
+      <img src="images/watches/watch3.jpg" alt="Argent Moon Phase">
+      <div class="card-overlay">
+        <span class="card-tag">Watches · Prestige</span>
+        <h3 class="card-name">Argent Moon Phase</h3>
+        <p class="card-desc">Sterling silver case featuring a blue enamel moon phase complication. Hand-stitched alligator strap in midnight blue. An heirloom in the making.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="watches" data-name="Rose Gold Élite" data-tag="Watches · Ladies">
+      <img src="images/watches/watch4.jpg" alt="Rose Gold Élite">
+      <div class="card-overlay">
+        <span class="card-tag">Watches · Ladies</span>
+        <h3 class="card-name">Rose Gold Élite</h3>
+        <p class="card-desc">Pavé diamond bezel encircling a mother-of-pearl dial in warm rose gold. A women's watch of celestial refinement — for the woman who has everything, except this.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <!-- SHOES -->
+    <div class="card" data-category="shoes" data-name="Obsidian Stiletto" data-tag="Shoes · Couture">
+      <img src="images/shoes/shoe1.jpg" alt="Obsidian Stiletto">
+      <div class="card-overlay">
+        <span class="card-tag">Shoes · Couture</span>
+        <h3 class="card-name">Obsidian Stiletto</h3>
+        <p class="card-desc">Hand-crafted in Florence from full-grain black leather. 110mm stiletto with a gold-plated heel pin and a barely-there ankle strap. The heel that finishes every look.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="shoes" data-name="Lagos Chunky Loafer" data-tag="Shoes · Men's">
+      <img src="images/shoes/shoe2.jpg" alt="Lagos Chunky Loafer">
+      <div class="card-overlay">
+        <span class="card-tag">Shoes · Men's</span>
+        <h3 class="card-name">Lagos Chunky Loafer</h3>
+        <p class="card-desc">Oversized black platform loafer in glossy calf leather with a 40mm lug sole. Where street luxury meets old-money sensibility. Bold and unapologetic.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="shoes" data-name="Crème Mule Slingback" data-tag="Shoes · Ladies">
+      <img src="images/shoes/shoe3.jpg" alt="Crème Mule Slingback">
+      <div class="card-overlay">
+        <span class="card-tag">Shoes · Ladies</span>
+        <h3 class="card-name">Crème Mule Slingback</h3>
+        <p class="card-desc">Butter-soft ivory suede mule with a sculptural block heel and gold hardware slingback detail. The off-duty shoe of the woman who never truly takes a day off.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="shoes" data-name="Desert Chelsea Boot" data-tag="Shoes · Men's">
+      <img src="images/shoes/shoe4.jpg" alt="Desert Chelsea Boot">
+      <div class="card-overlay">
+        <span class="card-tag">Shoes · Men's</span>
+        <h3 class="card-name">Desert Chelsea Boot</h3>
+        <p class="card-desc">Tan suede Chelsea boot with elasticated side panels and a stacked leather heel. Hand-welted sole, burnished toe cap. The boot that completes every Napphire menswear look.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <!-- ACCESSORIES -->
+    <div class="card" data-category="accessories" data-name="Sapphire Drop Necklace" data-tag="Accessories · Fine Jewellery">
+      <img src="images/accessories/acc1.jpg" alt="Sapphire Drop Necklace">
+      <div class="card-overlay">
+        <span class="card-tag">Accessories · Fine Jewellery</span>
+        <h3 class="card-name">Sapphire Drop Necklace</h3>
+        <p class="card-desc">A 4.2ct Ceylon sapphire pendant set in 18k white gold on a diamond pavé chain. The cornerstone of the Napphire signature — where our name meets your skin.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="accessories" data-name="Obsidian Bead Bracelet" data-tag="Accessories · Men's">
+      <img src="images/accessories/acc2.jpg" alt="Obsidian Bead Bracelet">
+      <div class="card-overlay">
+        <span class="card-tag">Accessories · Men's</span>
+        <h3 class="card-name">Obsidian Bead Bracelet</h3>
+        <p class="card-desc">Hand-strung volcanic obsidian beads with a 24k gold-plated centerpiece clasp. The power accessory — masculine, minimal, magnetic. Stack it. Own the room.</p>
+        <span class="card-action">View Piece</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FEATURED BANNER -->
+<div class="featured-banner">
+  <div class="featured-img">
+    <img src="images/featured/featured.jpg" alt="Featured Look">
+  </div>
+  <div class="featured-content">
+    <p class="section-label">The Napphire Philosophy</p>
+    <div class="gold-line"></div>
+    <p class="featured-quote">"Fashion is not about <em>clothing</em> — it is about the <em>architecture of identity</em>."</p>
+    <p class="featured-detail">
+      Every piece in the Napphire Collection is a deliberate act of self-expression.<br>
+      Crafted for those who understand that luxury is not a price tag —<br>
+      it is a way of moving through the world.
+    </p>
+    <a href="#collection" class="btn-primary"><span>Shop The Look</span></a>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat"><div class="stat-num" data-target="200">0</div><div class="stat-label">Exclusive Pieces</div></div>
+  <div class="stat"><div class="stat-num" data-target="12">0</div><div class="stat-label">Collections</div></div>
+  <div class="stat"><div class="stat-num" data-target="5000">0</div><div class="stat-label">Clients Worldwide</div></div>
+  <div class="stat"><div class="stat-num" data-target="8">0</div><div class="stat-label">Fashion Weeks</div></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-text">
+    <p class="section-label">The Atelier</p>
+    <h2 class="section-title" style="margin-bottom:40px">Crafted with<br><em>Intentional</em> Luxury</h2>
+    <p>The Napphire Collection was born from a singular vision: to dress the <strong>African elite</strong> in garments that rival — and surpass — the world's greatest fashion houses.</p>
+    <p>Every stitch is considered. Every fabric sourced from the finest mills in <strong>Italy, France, and Japan</strong>. Every silhouette sculpted to command attention and demand reverence.</p>
+    <p>We do not follow trends. We set them. The Napphire woman and man do not ask for a seat at the table — they <strong>build the table</strong>, and they dress accordingly.</p>
+    <a href="#collection" class="btn-primary" style="margin-top:40px"><span>Explore The Vision</span></a>
+  </div>
+  <div class="about-images">
+    <div class="about-img"><img src="images/about/about1.jpg" alt="Atelier"></div>
+    <div class="about-img"><img src="images/about/about2.jpg" alt="Detail"></div>
+    <div class="about-img"><img src="images/about/about3.jpg" alt="Craft"></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <p class="section-label">Client Stories</p>
+  <h2 class="section-title">Voices of the <em>Collection</em></h2>
+  <div class="testimonial-grid">
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"I wore the Noir Lattice Ballgown to the Lagos State Gala and didn't stop receiving compliments all night. Napphire is not just fashion — it is an experience."</p>
+      <span class="testimonial-author">Adaeze O. — Lagos, Nigeria</span>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"The Le Temps Doré watch is the finest timepiece I own. The craftsmanship is impeccable. Every detail speaks of a brand that truly understands luxury."</p>
+      <span class="testimonial-author">Chukwuemeka N. — Abuja, Nigeria</span>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">"My Heritage Plaid Suit arrived perfectly tailored. I wore it to a meeting in London and was stopped twice by strangers asking who I was wearing. Napphire. Always."</p>
+      <span class="testimonial-author">Segun A. — London, UK</span>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<div class="newsletter" id="contact">
+  <p class="section-label">Stay in the Circle</p>
+  <h2 class="section-title">Join the <em>Inner Collection</em></h2>
+  <p style="font-size:11px;letter-spacing:2px;color:var(--text-muted);margin-top:16px">Be the first to access new drops, private events, and exclusive lookbooks.</p>
+  <div class="newsletter-form">
+    <input type="email" placeholder="Your email address" id="emailInput">
+    <button onclick="subscribeEmail()">Join</button>
+  </div>
+  <p id="subMsg" style="font-size:10px;letter-spacing:3px;color:var(--gold);margin-top:20px;min-height:20px;opacity:0;transition:opacity .4s;"></p>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">
+    <span class="nav-logo">Napphire</span>
+    <p>Luxury Fashion House<br>Lagos · London · Paris<br><br>Where Elegance Becomes Identity</p>
+  </div>
+  <div class="footer-col">
+    <h4>Collection</h4>
+    <ul>
+      <li><a href="#">Gowns &amp; Evening</a></li>
+      <li><a href="#">Men's Tailoring</a></li>
+      <li><a href="#">Timepieces</a></li>
+      <li><a href="#">Designer Footwear</a></li>
+      <li><a href="#">Fine Accessories</a></li>
+    </ul>
+  </div>
+  <div class="footer-col">
+    <h4>Atelier</h4>
+    <ul>
+      <li><a href="#">Our Story</a></li>
+      <li><a href="#">Bespoke Orders</a></li>
+      <li><a href="#">Private Showroom</a></li>
+      <li><a href="#">Press &amp; Media</a></li>
+      <li><a href="#">Contact Us</a></li>
+    </ul>
+  </div>
+</footer>
+<div class="footer-bottom">© 2025 Napphire Collection · All Rights Reserved · Crafted with Intention</div>
+
+<script src="script.js"></script>
+</body>
+</html>
